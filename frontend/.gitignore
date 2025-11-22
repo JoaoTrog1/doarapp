@@ -1,0 +1,14 @@
+/build
+/.idea/
+/local.properties
+
+.DS_Store
+
+*.iml
+.gradle
+/captures
+.externalNativeBuild
+.cxx
+
+# Firebase
+google-services.json

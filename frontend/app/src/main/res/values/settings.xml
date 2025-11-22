@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources translatable="false">
+    <string name="app_name" >Doar.App</string>
+        <string name="api_base_url">sua url aqui</string>
+</resources>

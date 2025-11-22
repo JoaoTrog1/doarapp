@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="CANCEL">Cancelar</string>
+    <string name="CLOSE">Fechar</string>
+    <string name="BACK">Voltar</string>
+    <string name="CONFIRM">Confirmar</string>
+    <string name="LOGIN_ALERT">Faça login para mais opções!</string>
+    <string name="NO_IMAGE">Sem imagem</string>
+    <string name="SEARCH_PLACEHOLDER">Buscar…"</string>
+    <string name="SAVE">Salvar</string>
+    <string name="INFO">Informações</string>
+    <string name="DESCRIPTION">Descrição</string>
+    <string name="READ_MORE">Ler mais</string>
+    <string name="READ_LESS">Ler menos</string>
+    <string name="REQUEST">Solicitar</string>
+    <string name="CLEAR">Limpar</string>
+    <string name="APPLY">Aplicar</string>
+
+
+    <!--LOGIN SCREEN VARIABLES-->
+    <string name="LOGIN_TITLE">Faça seu login</string>
+    <string name="LOGIN_LABEL">Login</string>
+    <string name="PASSWORD_LABEL">Senha</string>
+    <string name="LOGIN_BUTTON_LABEL">Entrar</string>
+    <string name="FORGOT_PASSWORD_LABEL">Esqueceu sua senha?</string>
+    <string name="CREATE_ACCOUNT_LABEL">Não tem uma conta? Cadastre-se</string>
+    <string name="LOGIN_SUPPORTING_TEXT">Use seu nome de usuário ou e-mail</string>
+
+    <!--CREATE ACCOUNT SCREEN VARIABLES-->
+    <string name="CREATE_ACCOUNT_TITLE">Criar Conta</string>
+    <string name="NAME_LABEL">Nome Completo</string>
+    <string name="USERNAME_LABEL">Nome de Usuário</string>
+    <string name="EMAIL_LABEL">E-mail</string>
+    <string name="CONFIRM_PASSWORD_LABEL">Confirmar Senha</string>
+    <string name="BIRTHDATE_LABEL">Data de Nascimento</string>
+    <string name="CREATE_ACCOUNT_BUTTON_LABEL">Criar Conta</string>
+
+    <!--VERIFY ACCOUNT SCREEN VARIABLES-->
+    <string name="VERIFY_ACCOUNT_TITLE">Verificar Conta</string>
+    <string name="VERIFICATION_CODE_PROMPT_TITLE">Verifique sua conta</string>
+    <string name="VERIFICATION_PROMPT_ASSOCIATED_ACCOUNT">Para confirmar a conta associada a</string>
+    <string name="VERIFICATION_PROMPT_CHECK_EMAIL">por favor, insira o código que enviamos para o seu e-mail.</string>
+    <string name="VERIFICATION_CODE_LABEL">Código de Verificação</string>
+    <string name="VERIFY_BUTTON_LABEL">Verificar</string>
+    <string name="RESEND_CODE_LABEL">Não recebeu? Reenviar código</string>
+
+    <!--OFFERS SCREEN VARIABLES-->
+    <string name="MAIN_TITLE">Doações e Serviços</string>
+    <string name="FILTERS">Filtros</string>
+    <string name="LOGIN">Login</string>
+
+    <string name="OFFER_DISTANCE_FOR_FROM_LOCATION">A %1$s da sua localização</string>
+
+    <!--CREATE OFFER SCREEN VARIABLES-->
+    <string name="CREATE_OFFER_TITLE">Criar Doação ou Serviço</string>
+    <string name="CREATE_OFFER_BUTTON_LABEL">Publicar</string>
+    <string name="TITLE_LABEL">Título</string>
+    <string name="DESCRIPTION_LABEL">Descrição</string>
+    <string name="IMAGES_LABEL">Imagens (Opcional)</string>
+    <string name="SELECTED_IMAGE_PREVIEW">Pré-visualização da imagem selecionada</string>
+    <string name="REMOVE_IMAGE">Remover imagem</string>
+    <string name="ADD_IMAGES">Adicionar Imagens</string>
+    <string name="ADD_BUTTON_LABEL">Adicionar (%1$d/%2$d)</string>
+    <string name="LOCATION_LABEL">Localização</string>
+
+    <!--EDIT OFFER SCREEN VARIABLES-->
+    <string name="OFFER_SAVED_SUCCESS">Oferta salva com sucesso</string>
+    <string name="EDIT_OFFER_TITLE">Editar Doação ou Serviço</string>
+
+    <!--REQUEST OFFER SCREEN VARIABLES-->
+    <string name="REQUEST_SUCCESS_MESSAGE">Sua solicitação foi enviada com sucesso!</string>
+    <string name="DISTANCE_FROM_YOU">A %s de você</string>
+
+    <!--MY OFFERS SCREEN VARIABLES-->
+    <string name="MY_OFFERS_TITLE">Minhas Doações e Serviços</string>
+    <string name="MY_OFFERS_DESCRIPTION">Essas foram as doações ou serviços que você cadastrou</string>
+    <string name="EDIT">Editar</string>
+    <string name="DELETE">Excluir</string>
+
+    <!--REQUESTS SCREEN VARIABLES-->
+    <string name="REQUESTS_TITLE">Solicitações</string>
+
+    <!--LOCATION VARIABLES-->
+    <string name="SELECT_LOCATION_TITLE">Selecionar Localização</string>
+    <string name="LOCATION_LOADING_PLACEHOLDER">Buscando localização…</string>
+    <string name="LOCATION_EMPTY_PLACEHOLDER">Toque para selecionar a localização</string>
+    <string name="LOCATION_ICON_DESCRIPTION">Ícone de Localização</string>
+    <string name="CENTER_ON_MY_LOCATION_BUTTON">Centralizar na minha localização</string>
+    <string name="LOCATION_NOT_FOUND">Endereço não encontrado</string>
+    <string name="SELECT_LOCATION_BUTTON_LABEL">Selecionar este local</string>
+    <string name="SEARCH_LOCATION_PLACEHOLDER">Buscar por endereço…</string>
+    <string name="CLEAR_SEARCH_BUTTON">Limpar busca</string>
+    <string name="ERROR_LOCATION_PERMISSION_DENIED">Permissão de localização não concedida.</string>
+    <string name="ERROR_ADDRESS_NOT_FOUND">Endereço não encontrado</string>
+    <string name="ERROR_COORDINATES_UNAVAILABLE">Não foi possível obter as coordenadas.</string>
+    <string name="ERROR_FETCHING_ADDRESS">Erro ao buscar endereço: %1$s</string>
+    <string name="ERROR_SEARCHING_LOCATION">Erro ao buscar local: %1$s</string>
+
+    <!--OFFER CATEGORY VARIABLES-->
+    <string name="CATEGORY_CLOTHING_AND_FOOTWEAR">Roupas e Calçados</string>
+    <string name="CATEGORY_FURNITURE">Móveis</string>
+    <string name="CATEGORY_APPLIANCES_AND_ELECTRONICS">Eletrodomésticos e Eletrônicos</string>
+    <string name="CATEGORY_FOOD">Alimentos</string>
+    <string name="CATEGORY_TOYS">Brinquedos</string>
+    <string name="CATEGORY_HYGIENE_AND_CLEANING">Higiene e Limpeza</string>
+    <string name="CATEGORY_BOOKS_AND_EDUCATIONAL">Livros e Material Educacional</string>
+    <string name="CATEGORY_EDUCATION_AND_CLASSES">Educação e Aulas</string>
+    <string name="CATEGORY_REPAIRS_AND_MAINTENANCE">Reparos e Manutenção</string>
+    <string name="CATEGORY_HEALTH_AND_WELLNESS">Saúde e Bem-estar</string>
+    <string name="CATEGORY_SOCIAL_AND_COMMUNITY_SUPPORT">Apoio Social e Comunitário</string>
+    <string name="CATEGORY_OTHERS">Outros</string>
+
+    <!--ERROR INPUT MESSAGES-->
+    <string name="ERROR_FIELD_REQUIRED">Este campo é obrigatório</string>
+    <string name="ERROR_INVALID_EMAIL">O e-mail informado não é válido</string>
+    <string name="ERROR_PASSWORDS_DO_NOT_MATCH">As senhas não coincidem</string>
+    <string name="BIRTHDATE_ERROR_TOO_YOUNG">É preciso ter pelo menos 10 anos</string>
+    <string name="INSUFFICIENT_AUTHENTICATION">Você precisa estar autenticado para acessar este recurso</string>
+    <string name="ERROR_VERIFICATION_CODE_SIZE">O código de verificação precisa conter 6 dígitos</string>
+
+    <string name="ERROR_TITLE_MIN_LENGTH">O título deve ter no mínimo 3 caracteres</string>
+    <string name="ERROR_TITLE_MAX_LENGTH">O título deve ter no máximo 100 caracteres</string>
+    <string name="ERROR_DESC_MIN_LENGTH">A descrição deve ter no mínimo 3 caracteres</string>
+    <string name="ERROR_DESC_MAX_LENGTH">A descrição deve ter no máximo 500 caracteres</string>
+
+    <string name="ERROR_NAME_TOO_SHORT">O nome deve ter pelo menos 3 caracteres</string>
+    <string name="ERROR_USERNAME_TOO_SHORT">O nome de usuário deve ter pelo menos 3 caracteres</string>
+    <string name="ERROR_USERNAME_INVALID">O nome de usuário pode conter apenas letras, números, e os caracteres ‘.’, ‘_’, ‘-’</string>
+    <string name="ERROR_PASSWORD_TOO_SHORT">A senha deve ter pelo menos 8 caracteres</string>
+    <string name="ERROR_DATE_IN_FUTURE">A data de nascimento não pode ser no futuro</string>
+
+    <!--ICONS DESCRIPTIONS-->
+    <string name="SHOW_PASSWORD_DESCRIPTION">Mostrar senha</string>
+    <string name="HIDE_PASSWORD_DESCRIPTION">Esconder senha</string>CALENDAR_DESCRIPTION
+    <string name="CALENDAR_DESCRIPTION">Calendário</string>
+
+    <!--ERROR CODES-->
+    <string name="GENERIC_MESSAGE">Ocorreu um erro na sua requisição.</string>
+    <string name="NETWORK_ERROR">Falha de conexão. Verifique sua internet.</string>
+    <string name="BAD_CREDENTIALS">Usuário ou senha inválidos. Por favor, tente novamente.</string>
+    <string name="VALIDATION_ERROR">Por favor verifique os campos e tente novamente.</string>
+    <string name="INVALID_CREDENTIALS">O código de verificação informado é inválido ou está expirado. Por favor, tente novamente ou solicite um novo.</string>
+    <string name="TOO_MANY_REQUESTS">Muitos códigos de verifição foram solicitados. Por favor, aguarde e tente novamente.</string>
+    <string name="SAVE_CHANGES_BUTTON_LABEL">Salvar Doação ou Serviço</string>
+    <string name="USERNAME_TAKEN">Nome de usuário já está em uso</string>
+    <string name="EMAIL_TAKEN">E-mail já está em uso</string>
+    <string name="INVALID_STATE">Código de confirmção inválido</string>
+    <string name="INVALID_CODE">Código de confirmção inválido</string>
+    <string name="ACCOUNT_NOT_CONFIRMED">Conta não confirmada</string>
+
+</resources>

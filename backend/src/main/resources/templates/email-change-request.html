@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Confirmação de Alteração de E-mail</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; padding: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        u + #body a { color: inherit; text-decoration: none; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; }
+        @media screen and (max-width: 600px) {
+            .container { width: 100% !important; max-width: 100% !important; }
+            .content-padding { padding-left: 20px !important; padding-right: 20px !important; }
+            .code-box { padding: 15px 20px !important; }
+            .code-text { font-size: 28px !important; letter-spacing: 4px !important; }
+        }
+    </style>
+</head>
+
+<body id="body" style="margin: 0; padding: 0; background-color: #f2f5f8;">
+<table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="background-color: #f2f5f8;">
+    <tr>
+        <td align="center" valign="top" style="padding: 20px 0;">
+            <table class="container" role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; background-color: #ffffff; border-radius: 8px; border: 1px solid #dee2e6; overflow: hidden;">
+                <tr>
+                    <td align="center" style="padding: 30px 20px; background-color: #007bff;">
+                        <h1 style="margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 28px; color: #ffffff; font-weight: 700;">
+                            Confirmação de E-mail
+                        </h1>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="content-padding" align="left" style="padding: 30px 40px 20px 40px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">
+                        <h2 style="margin: 0; font-size: 22px; color: #212529; font-weight: 700;">
+                            Olá, ${name}!
+                        </h2>
+                        <p style="margin: 20px 0 0; font-size: 16px; line-height: 1.6; color: #495057;">
+                            Você solicitou a alteração do e-mail de sua conta. Para **confirmar que este novo endereço pertence a você**, use o código abaixo no aplicativo:
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" style="padding: 10px 40px 30px 40px;">
+                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                            <tr>
+                                <td class="code-box" align="center" style="background-color: #e9ecef; border-radius: 6px; padding: 20px 30px;">
+                                    <p class="code-text" style="margin: 0; font-family: 'Courier New', Courier, monospace; font-size: 32px; font-weight: bold; color: #212529; letter-spacing: 8px;">
+                                        ${code}
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="content-padding" align="left" style="padding: 0px 40px 40px 40px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">
+                        <p style="margin: 15px 0 0; font-size: 16px; line-height: 1.6; color: #495057;">
+                            **Atenção:** Se você não iniciou esta alteração, ignore este e-mail. Sua conta permanecerá segura no endereço de e-mail anterior.
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" style="padding: 20px; background-color: #f8f9fa; border-top: 1px solid #dee2e6;">
+                        <p style="margin: 0; font-family: Arial, sans-serif; font-size: 12px; color: #6c757d;">
+                            &copy; 2025 doar.app Todos os direitos reservados.
+                        </p>
+                        <p style="margin:8px 0 0;font-family:Arial,sans-serif;font-size:12px;color:#6c757d;">
+                            Em caso de dúvidas, entre em contato: <a href="mailto:suporte@doar.app" style="color:#007bff;">suporte@doar.app</a>
+                        </p>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

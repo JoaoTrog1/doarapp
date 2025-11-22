@@ -1,0 +1,17 @@
+# Arquivos sensíveis
+.env
+*.env
+serviceAccountKey.json
+google-services.json
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
